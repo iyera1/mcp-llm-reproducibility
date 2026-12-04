@@ -51,7 +51,7 @@ Run from the repository root (e.g. as an RStudio / Posit Cloud project):
 
 ```r
 install.packages(c("remotes", "DoseFinding", "ggplot2"))
-remotes::install_github("johnsonandjohnson/appendMCP@93cd574")   # the version used here (see Software)
+remotes::install_github("johnsonandjohnson/appendMCP@93cd574a2182c0cd86d27ac7e7a80c7e2f0dfb7c")  # commit 93cd574, the version used here
 
 source("run_experiment.R")    # Tests 1–2
 source("run_variability.R")   # Test 3 (60 runs; slow)
@@ -100,6 +100,7 @@ DoseFinding 1.4-2. Exact package versions are in the `session_info*.txt` files.
 (`inst/config_repository/example_study.R` at commit `93cd574`, unchanged), and the configs in
 `agents/` are AI-made edits of it. They are included here, with credit to the appendMCP authors, under appendMCP's
 GPL-3 licence.
+
 The AI-agent step was run interactively with one model (Claude); the GPT-5.1 app and agent
 pipeline described for appendMCP are not public.
 
