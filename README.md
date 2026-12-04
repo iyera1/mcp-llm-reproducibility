@@ -15,7 +15,8 @@ All data are **simulated**; no patient data are used.
 [appendMCP](https://github.com/johnsonandjohnson/appendMCP) is an R package, developed by J&J,
 for simulating Phase III designs that use graphical multiple testing procedures. Each scenario is
 one configuration object, and its developers describe an AI layer that edits configurations from
-plain language. This project asks whether that workflow is reproducible, then applies the same
+plain language and an agent pipeline that builds scenario grids, runs simulations and writes
+reports (Grayling & Tymofyeyev, ISBS 2026 [1], slides 19–28). This project asks whether that workflow is reproducible, then applies the same
 pattern to MCPMod dose-finding.
 
 | Test | Question | Script |
@@ -92,7 +93,7 @@ pipeline described for appendMCP are not public.
 
 ## References
 
-1. Grayling MJ, Tymofyeyev Y (2026). Practical implementation of graphical multiple testing procedures in group-sequential designs. ISBS 2026, Madrid; appendMCP R package.
+1. Grayling M, Tymofyeyev Y (2026). *Practical implementation of graphical multiple testing procedures in group-sequential designs* [conference presentation]. ISBS 2026 – The 8th International Symposium on Biopharmaceutical Statistics, Madrid, Spain, 15 October 2026. The appendMCP workflow and its AI layer are described on slides 19–28 ("Repetitive scenario processing" to "What this changes"). appendMCP R package: https://github.com/johnsonandjohnson/appendMCP
 2. Bretz F, Pinheiro JC, Branson M (2005). Combining multiple comparisons and modeling techniques in dose-response studies. *Biometrics* 61:738–748.
 3. Pinheiro J, Bornkamp B, Glimm E, Bretz F (2014). Model-based dose finding under model uncertainty using general parametric models. *Stat Med* 33:1646–1661.
 4. Maurer W, Bretz F (2013). Multiple testing in group sequential trials using graphical approaches. *Stat Biopharm Res* 5:311–320.
