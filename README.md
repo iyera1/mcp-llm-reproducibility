@@ -88,6 +88,16 @@ in `results/variability_runs.csv`, so any single run can be reproduced.
 
 R 4.6.1 and 4.6.2 (R was updated between runs) on Posit Cloud; appendMCP 0.3.0;
 DoseFinding 1.4-2. Exact package versions are in the `session_info*.txt` files.
+
+- **appendMCP** 0.3.0: Tymofyeyev Y, Grayling M. *appendMCP: Tools for Defining Graphical Multiple
+  Testing Procedures in Group Sequentially Designed Trials*. R package, Johnson & Johnson.
+  https://github.com/johnsonandjohnson/appendMCP (licence: GPL-3).
+- **DoseFinding** 1.4-2: see reference [5].
+
+`baseline/example_study.R` is appendMCP's built-in example configuration
+(`inst/config_repository/example_study.R`, unchanged), and the configs in `agents/` are AI-made
+edits of it. They are included here, with credit to the appendMCP authors, under appendMCP's
+GPL-3 licence.
 The AI-agent step was run interactively with one model (Claude); the GPT-5.1 app and agent
 pipeline described for appendMCP are not public.
 
